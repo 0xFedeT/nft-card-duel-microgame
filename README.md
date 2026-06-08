@@ -4,6 +4,12 @@ Mint Clash is a small browser-playable NFT card duel microgame built for the Bui
 
 Players mint mock NFT cards, then use those owned cards in a fast CPU duel. The NFT collection is not cosmetic: each card's attack, defense, rarity, and trait directly change battle resolution.
 
+## Live Demo
+
+GitHub Pages deployment:
+
+https://0xfedet.github.io/nft-card-duel-microgame/
+
 ## Demo Mode
 
 This submission uses a clearly labeled mock mint flow.
